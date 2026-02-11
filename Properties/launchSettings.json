@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "TURBOAZ": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
